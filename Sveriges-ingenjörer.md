@@ -1,0 +1,2 @@
+Under Sveriges ingenjörer i förra årets entreprenörskap fick vi göra ett helt eget företag med "drakar" som bedömmer. 
+Under det projektet lärde jag mig att sammarbeta med andra och jobba i kritiska lägen. Jag lärde mig även att marknadsföra något som inte var helt innovativt. 
