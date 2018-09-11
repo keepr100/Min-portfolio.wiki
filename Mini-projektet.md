@@ -1,0 +1,1 @@
+I gränssnittsdesign så var det sista projektet att utveckla en katastrofal hemsida. Det var givande pga hur man såg alla designfel genom uppdelning. Man får en bättre mal av hur saker ska vara uppställda. 
