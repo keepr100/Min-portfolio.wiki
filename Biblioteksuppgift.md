@@ -1,0 +1,1 @@
+När vi gjorde biblioteks-uppgiften i programmering 1 så utvecklade det min problemlösningsförmåga. 
