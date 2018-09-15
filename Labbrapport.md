@@ -1,0 +1,1 @@
+Under fysiken fick man en större förståelse för det vi hela tiden räknade på, en specifikt labb handlade om lyftkraft och tryck mot en viss yta under vatten. 
