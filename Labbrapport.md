@@ -1,1 +1,1 @@
-Under fysiken fick man en större förståelse för det vi hela tiden räknade på, en specifikt labb handlade om lyftkraft och tryck mot en viss yta under vatten. 
+Under fysiken fick man en större förståelse för det vi hela tiden räknade på, en specifikt labb handlade om lyftkraft och tryck mot en viss yta under vatten. Allt räknade jag gjorde på papper visades i verkligheten. 
