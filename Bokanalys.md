@@ -1,1 +1,1 @@
-Jag skrev en bokanalys för andra gången själv med minimal respons vilken utökade mina kunskaper i vetenskapligt skrivande. 
+Jag skrev en bokanalys för andra gången själv med minimal respons vilken utökade mina kunskaper i vetenskapligt skrivande. Det gjorde det för att, första gången ska skrev en bokanalys så fick jag en rejäl konstruktiv feedback. Därefter skrev jag en helt själv utan feedbacken. 
