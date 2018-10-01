@@ -1,1 +1,3 @@
 I gränssnittsdesign så var det sista projektet att utveckla en katastrofal hemsida. Det var givande pga hur man såg alla designfel genom att dela upp sidan på på olika sätt. Man får en bättre bild av hur saker ska vara uppställda, vart egentligen ska stå. Man tror hela tiden att man ska göra något på känsla. Vilka färger eller hur något ska reagera osv. Det man inte tänkte på var då uppställningen. 
+
+[https://github.com/keepr100/Min-portfolio/tree/master/Gr%C3%A4nsfixapro](https://github.com/keepr100/Min-portfolio/tree/master/Gr%C3%A4nsfixapro)
